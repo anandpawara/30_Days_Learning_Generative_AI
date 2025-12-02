@@ -25,12 +25,19 @@ A comprehensive learning journey through modern generative AI concepts, tools, a
 - ["GPT-4 Technical Report"](https://cdn.openai.com/papers/gpt-4.pdf)
 
 #### YouTube
+- [Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer](https://www.youtube.com/watch?v=sVcwVQRHIc8&t)
 - [Andrej Karpathy — "The State of GPT"](https://www.youtube.com/watch?v=bZQun8Y4L2A)
 - [OpenAI Dev Day (must-watch)](https://www.youtube.com/@OpenAI)
+
+### Stanford Lectures
+- [CME 295](https://cme295.stanford.edu/syllabus/)
 
 #### Reddit
 - r/MachineLearning "LLM Models Comparison"
 - r/LocalLLaMA "Llama 3 deep dive threads"
+
+### Medium articles
+- [Compilation of most asked system design, ML systems, LLM system designs](https://naina0412.medium.com/bookmark-compilation-of-most-asked-system-design-ml-system-design-case-studies-and-llm-system-c722935d2e0c)
 
 ---
 
